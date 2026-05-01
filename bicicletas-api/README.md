@@ -15,7 +15,7 @@ API REST para la gestión de alquiler de bicicletas urbanas. Permite registrar b
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/TU_USUARIO/bicicletas-api.git
+git https://github.com/marianaocdev-rgb/bicicletas-api.git
 cd bicicletas-api
 ```
 
